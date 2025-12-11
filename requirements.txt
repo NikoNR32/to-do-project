@@ -1,0 +1,5 @@
+# flask webapp
+Flask
+
+# kobling til mariadb/mysql
+mysql-connector-python

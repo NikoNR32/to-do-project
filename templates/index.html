@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do Liste</title>
+    <!-- kobler til css-fila -->
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+    <h1>To-Do Liste</h1>
+
+    <!-- knapp for å lage ny oppgave -->
+    <a class="button" href="/add">+ Ny oppgave</a>
+
+    <ul>
+        <!-- går gjennom alle tasks fra databasen -->
+        {% for task in tasks %}
+        <li class="{% if task.completed %}done{% endif %}">
+            <h3>{{ task.title }}</h3>
+            <p>{{ task.description }}</p>
+
+            <!-- bare vis fullfør-knapp hvis den ikke er ferdig -->
+            {% if not task.completed %}
+            <a class="small-btn" href="/complete/{{ task.id }}">Fullfør</a>
+            {% endif %}
+
+            <a class="small-btn red" href="/delete/{{ task.id }}">Slett</a>
+        </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>

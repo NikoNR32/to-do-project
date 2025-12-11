@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ny oppgave</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+    <h1>Ny oppgave</h1>
+
+    <!-- skjema for å legge til en ny task -->
+    <form method="POST">
+        <label>Tittel:</label><br>
+        <input type="text" name="title" required><br><br>
+
+        <label>Beskrivelse:</label><br>
+        <textarea name="description"></textarea><br><br>
+
+        <button type="submit">Lagre</button>
+    </form>
+
+    <br>
+    <a href="/">Tilbake</a>
+
+</body>
+</html>
+
